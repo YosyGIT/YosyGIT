@@ -49,7 +49,10 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 
 <samp>
   <img src="https://img.shields.io/badge/Pulso-v1.5.6-8A2BE2?style=for-the-badge" alt="Pulso v1.5.6">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"><br>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <a href="https://github.com/YosyGIT/pulso-yt" target="_blank">
+    <img src="https://img.shields.io/badge/Ver%20Repositorio-pulso--yt-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorio pulso-yt">
+  </a><br>
   <b>Pulso — Auditoría y limpieza de suscripciones inactivas en YouTube</b><br>
   <i>Script de consola con interfaz flotante en Shadow DOM para analizar la actividad reciente de canales, filtrar por meses o años y gestionar bajas de forma controlada.</i>
 </samp>
@@ -151,4 +154,8 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 
 <br>
 
-<p align="
+<p align="center">
+  <img src="https://api.visitorbadge.io/api/visitors?path=YosyGIT&countColor=%238A2BE2&style=for-the-badge" alt="Contador de Visitas">
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" width="100%" />
