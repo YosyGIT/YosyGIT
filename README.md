@@ -48,13 +48,14 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 ## Proyectos
 
 <samp>
+  <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='18' height='18' fill='none'%3E%3Cpath d='M3 12h4l2.2-5.5L13.5 18l2.5-6H21' stroke='%238A2BE2' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" width="18" height="18" alt="Logo Pulso">
   <img src="https://img.shields.io/badge/Pulso-v1.5.6-8A2BE2?style=for-the-badge" alt="Pulso v1.5.6">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"><br>
+  <b>Pulso — Auditoría y limpieza de suscripciones inactivas en YouTube</b><br>
+  <i>Script de consola con interfaz flotante en Shadow DOM para analizar la actividad reciente de canales, filtrar por meses o años y gestionar bajas de forma controlada.</i><br><br>
   <a href="https://github.com/YosyGIT/pulso-yt" target="_blank">
     <img src="https://img.shields.io/badge/Ver%20Repositorio-pulso--yt-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorio pulso-yt">
-  </a><br>
-  <b>Pulso — Auditoría y limpieza de suscripciones inactivas en YouTube</b><br>
-  <i>Script de consola con interfaz flotante en Shadow DOM para analizar la actividad reciente de canales, filtrar por meses o años y gestionar bajas de forma controlada.</i>
+  </a>
 </samp>
 
 <details>
