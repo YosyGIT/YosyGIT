@@ -16,8 +16,6 @@
 
 ---
 
-
-
 ## Sobre mí
 
 Apasionado por la tecnología y el desarrollo de software, actualmente me encuentro cursando el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)**. Mi enfoque principal está en el diseño de sistemas lógicos, la optimización de procesos y la automatización inteligente.
@@ -32,18 +30,11 @@ Apasionado por la tecnología y el desarrollo de software, actualmente me encuen
 
 Me motiva el aprendizaje constante, afrontar retos complejos de optimización y aportar valor real en proyectos tecnológicos. Busco activamente oportunidades para dar mis primeros pasos profesionales en roles **Trainee/Junior** o **Prácticas**.
 
-
 ---
-
-
 
 ## Stack Técnico
 
-
-
 Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo experiencia en mi formación:
-
-
 
 | Categoría | Tecnologías |
 | :--- | :--- |
@@ -54,7 +45,25 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 
 ---
 
+## Proyectos
 
+<samp>
+  <img src="https://img.shields.io/badge/Pulso-v1.5.6-8A2BE2?style=for-the-badge" alt="Pulso v1.5.6">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"><br>
+  <b>Pulso — Auditoría y limpieza de suscripciones inactivas en YouTube</b><br>
+  <i>Script de consola con interfaz flotante en Shadow DOM para analizar la actividad reciente de canales, filtrar por meses o años y gestionar bajas de forma controlada.</i>
+</samp>
+
+<details>
+  <summary style="cursor: pointer; outline: none; margin-top: 2px;"><sub style="color: #708090;"><i> Ver detalles del proyecto...</i></sub></summary>
+  <samp>
+- <b>Análisis de actividad:</b> Extracción de <code>ytInitialData</code>, búsqueda de vídeos y cálculo de antigüedad relativa.<br>
+- <b>Filtros y control:</b> Umbral configurable en meses o años, detención de escaneo y selección de canales.<br>
+- <b>Baja segura:</b> Ejecución progresiva con pausas periódicas y diagnóstico desde <code>window.__PULSO__</code>.
+  </samp>
+</details>
+
+---
 
 ## Formación académica
 
@@ -67,10 +76,10 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 <details>
   <summary style="cursor: pointer; outline: none; margin-top: 2px;"><sub style="color: #708090;"><i> Desplegar competencias aprendidas...</i></sub></summary>
   <samp>
-    • <b>Programación:</b> Desarrollo en Java, POO y patrones.<br>
-    • <b>Frontend:</b> Interfaces dinámicas con HTML5, CSS3 y JS.<br>
-    • <b>Scripting:</b> Automatización en PowerShell y Bash.<br>
-    • <b>Datos:</b> Gestión en PL/SQL (Oracle) y SQL (MySQL).<br>
+- <b>Programación:</b> Desarrollo en Java, POO y patrones.<br>
+- <b>Frontend:</b> Interfaces dinámicas con HTML5, CSS3 y JS.<br>
+- <b>Scripting:</b> Automatización en PowerShell y Bash.<br>
+- <b>Datos:</b> Gestión en PL/SQL (Oracle) y SQL (MySQL).<br>
   </samp>
 </details>
 
@@ -85,9 +94,9 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 <details>
   <summary style="cursor: pointer; outline: none; margin-top: 2px;"><sub style="color: #708090;"><i> Desplegar competencias aprendidas...</i></sub></summary>
   <samp>
-    • <b>Soporte Técnico:</b> Diagnóstico/reparación de hardware y S.O.<br>
-    • <b>Incidencias:</b> Solución de problemas de red y seguridad.<br>
-    • <b>Gestión:</b> Asistencia especializada y control de inventario.
+- <b>Soporte Técnico:</b> Diagnóstico/reparación de hardware y S.O.<br>
+- <b>Incidencias:</b> Solución de problemas de red y seguridad.<br>
+- <b>Gestión:</b> Asistencia especializada y control de inventario.
   </samp>
 </details>
 
@@ -102,10 +111,10 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 <details>
   <summary style="cursor: pointer; outline: none; margin-top: 2px;"><sub style="color: #708090;"><i> Desplegar competencias aprendidas...</i></sub></summary>
   <samp>
-    • <b>Desarrollo:</b> Uso de Unity y mecánicas de juego en C.<br>
-    • <b>Entornos RV:</b> Optimización inmersiva con alta carga visual.<br>
-    • <b>Arte Visual:</b> Modelado 3D, texturizado y diseño en Pixel Art.<br>
-    • <b>Proyectos:</b> Redacción técnica de GDD y Testing/QA.
+- <b>Desarrollo:</b> Uso de Unity y mecánicas de juego en C.<br>
+- <b>Entornos RV:</b> Optimización inmersiva con alta carga visual.<br>
+- <b>Arte Visual:</b> Modelado 3D, texturizado y diseño en Pixel Art.<br>
+- <b>Proyectos:</b> Redacción técnica de GDD y Testing/QA.
   </samp>
 </details>
 
@@ -142,8 +151,4 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 
 <br>
 
-<p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=YosyGIT&countColor=%238A2BE2&style=for-the-badge" alt="Contador de Visitas">
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" width="100%" />
+<p align="
