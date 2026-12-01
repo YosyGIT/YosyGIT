@@ -53,7 +53,7 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"><br>
   <b>Pulso — Auditoría y limpieza de suscripciones inactivas en YouTube</b><br>
   <i>Script de consola con interfaz flotante en Shadow DOM para analizar la actividad reciente de canales, filtrar por meses o años y gestionar bajas de forma controlada.</i><br><br>
-  <a href="[https://github.com/YosyGIT/pulso-yt](https://github.com/YosyGIT/pulso-yt/blob/main/src/assets/pulso.svg)" target="_blank">
+  <a href="https://raw.githubusercontent.com/YosyGIT/pulso-yt/main/src/assets/pulso.svg" target="_blank">
     <img src="https://img.shields.io/badge/Ver%20Repositorio-pulso--yt-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositorio pulso-yt">
   </a>
 </samp>
