@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=250&section=header&text=Jos%C3%A9%20Rubia%20Incl%C3%A1n&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Web%20%7C%20Automatizaci%C3%B3n&descAlignY=58&descAlign=60&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=250&section=header&text=Jos%C3%A9%20Rubia%20Incl%C3%A1n&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Web%20%7C%20Full%20Stack&descAlignY=58&descAlign=60&descSize=20" width="100%" />
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=800&lines=Estudiante+de+Desarrollo+de+Aplicaciones+Web+(DAW);Enfocado+en+crear+soluciones+eficientes+y+escalables;Especialista+en+Gesti%C3%B3n+de+Datos+y+Automatizaci%C3%B3n" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=800&lines=Estudiante+de+Desarrollo+de+Aplicaciones+Web+(DAW);Enfocado+en+crear+soluciones+eficientes+y+escalables;Desarrollo+Backend%2C+Frontend+y+Despliegue+con+Docker" alt="Typing SVG" />
   </a>
 </div>
 
@@ -18,17 +18,17 @@
 
 ## Sobre mí
 
-Apasionado por la tecnología y el desarrollo de software, actualmente me encuentro cursando el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)**. Mi enfoque principal está en el diseño de sistemas lógicos, la optimización de procesos y la automatización inteligente.
+Apasionado por la tecnología y el desarrollo de software, actualmente me encuentro cursando el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)**. Mi enfoque principal está en el desarrollo web integral, el diseño de arquitecturas lógicas y la optimización de procesos digitales.
 
 > [!NOTE]
 > **Especializaciones y Base Técnica**
-> Especializado en el desarrollo con **Java** y **JavaScript**, cuento con una sólida capacidad para el diseño y gestión de bases de datos complejas mediante **PL/SQL (Oracle)** y **SQL (MySQL)**. También manejo entornos de terminal en Windows y Linux (gestión de usuarios, volúmenes...), y para la automatización de tareas mediante el uso de scripts en **PowerShell** y **Bash**. Asimismo, poseo conocimientos en lenguajes de marcas (**HTML** y **CSS**).
+> Cuento con una sólida base en desarrollo web con **PHP**, **JavaScript** y **Java**, así como en el diseño y gestión de bases de datos relacionales mediante **PL/SQL (Oracle)** y **SQL (MySQL)**. Manejo entornos de contenedores con **Docker**, administración de sistemas en Windows y Linux, y automatización de tareas con **PowerShell** y **Bash**, complementado con maquetación en **HTML5** y **CSS3**.
 
 > [!IMPORTANT]
-> **Cosas importantes sobre mí (Aprendizaje Autónomo)**
-> Me apasiona la innovación y actualmente estoy expandiendo mis conocimientos de forma autodidacta. Estoy aprendiendo a desarrollar sitios web modernos con frameworks como **Next.js** y **Tailwind CSS**, e implementando la optimización de flujos de trabajo e integración de herramientas de IA con **n8n** y **Google Antigravity**.
+> **Enfoque Actual y Aprendizaje Continuo**
+> Actualmente estoy profundizando en el desarrollo de aplicaciones web dinámicas (cliente y servidor), despliegue de servicios en contenedores con **Docker** y aplicación de soluciones digitales en entornos productivos. También exploro tecnologías modernas como **Next.js** y **Tailwind CSS** para seguir ampliando mi perfil web.
 
-Me motiva el aprendizaje constante, afrontar retos complejos de optimización y aportar valor real en proyectos tecnológicos. Busco activamente oportunidades para dar mis primeros pasos profesionales en roles **Trainee/Junior** o **Prácticas**.
+Me motiva el aprendizaje constante, afrontar retos técnicos reales y aportar valor en equipo. Busco activamente oportunidades para dar mis primeros pasos profesionales en roles **Trainee/Junior** o **Prácticas**.
 
 ---
 
@@ -38,10 +38,10 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 
 | Categoría | Tecnologías |
 | :--- | :--- |
-| **Lenguajes Clave** | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) |
-| **Bases de Datos** | ![Oracle PL/SQL](https://img.shields.io/badge/Oracle%20PL/SQL-%23F80000.svg?style=for-the-badge&logo=oracle&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white) |
-| **Herramientas / S.O.** | ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-%230078D4.svg?style=for-the-badge&logo=windows&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white) |
-| **Herramientas / IA** | ![n8n](https://img.shields.io/badge/n8n-%23FF6633.svg?style=for-the-badge&logo=n8n&logoColor=white) ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white) |
+| **Lenguajes y Web** | ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) |
+| **Bases de Datos** | ![MySQL](https://img.shields.io/badge/mysql-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Oracle PL/SQL](https://img.shields.io/badge/Oracle%20PL/SQL-%23F80000.svg?style=for-the-badge&logo=oracle&logoColor=white) |
+| **Contenedores y DevOps** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white) |
+| **Sistemas y Scripting** | ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-%230078D4.svg?style=for-the-badge&logo=windows&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) |
 
 ---
 
@@ -49,7 +49,7 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 
 <samp>
   <img src="https://raw.githubusercontent.com/YosyGIT/pulso-yt/main/src/assets/pulso.svg" width="22" height="22" alt="Logo Pulso">
-  <img src="https://img.shields.io/badge/Pulso-v1.5.24-8A2BE2?style=for-the-badge" alt="Pulso v1.5.24">
+  <img src="https://img.shields.io/badge/Pulso-v1.5.41-8A2BE2?style=for-the-badge" alt="Pulso v1.5.41">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"><br>
   <b>Pulso — Auditoría y limpieza de suscripciones inactivas en YouTube</b><br>
   <i>Script de consola con interfaz flotante en Shadow DOM para analizar la actividad reciente de canales, filtrar por meses o años y gestionar bajas reales de forma controlada.</i><br><br>
@@ -80,10 +80,11 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 <details>
   <summary style="cursor: pointer; outline: none; margin-top: 2px;"><sub style="color: #708090;"><i> Desplegar competencias aprendidas...</i></sub></summary>
   <samp>
-- <b>Programación:</b> Desarrollo en Java, POO y patrones.<br>
-- <b>Frontend:</b> Interfaces dinámicas con HTML5, CSS3 y JS.<br>
-- <b>Scripting:</b> Automatización en PowerShell y Bash.<br>
-- <b>Datos:</b> Gestión en PL/SQL (Oracle) y SQL (MySQL).<br>
+- <b>Desarrollo Full Stack:</b> Aplicaciones web con PHP, JavaScript (DOM/modular), Java, HTML5 y CSS3.<br>
+- <b>Despliegue y Contenedores:</b> Creación y gestión de entornos aislados con Docker.<br>
+- <b>Bases de Datos:</b> Diseño y consultas avanzadas en MySQL y Oracle PL/SQL.<br>
+- <b>Digitalización Aplicada:</b> Enfoque de soluciones tecnológicas y transformación digital en sectores productivos.<br>
+- <b>Scripting y Sistemas:</b> Administración y automatización en Linux y Windows (Bash / PowerShell).
   </samp>
 </details>
 
@@ -115,7 +116,7 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 <details>
   <summary style="cursor: pointer; outline: none; margin-top: 2px;"><sub style="color: #708090;"><i> Desplegar competencias aprendidas...</i></sub></summary>
   <samp>
-- <b>Desarrollo:</b> Uso de Unity y mecánicas de juego en C.<br>
+- <b>Desarrollo:</b> Uso de Unity y mecánicas de juego en C#.<br>
 - <b>Entornos RV:</b> Optimización inmersiva con alta carga visual.<br>
 - <b>Arte Visual:</b> Modelado 3D, texturizado y diseño en Pixel Art.<br>
 - <b>Proyectos:</b> Redacción técnica de GDD y Testing/QA.
@@ -127,7 +128,7 @@ Estas son algunas de las tecnologías y lenguajes con los que trabajo y tengo ex
 ## ¿Conectamos?
 
 <p align="center">
-  ¡Estoy siempre abierto a charlar sobre desarrollo, automatización o nuevas tecnologías!
+  ¡Estoy siempre abierto a charlar sobre desarrollo web, proyectos o nuevas oportunidades!
 </p>
 
 <table align="center" style="border-collapse: collapse; border: none; background: transparent;">
